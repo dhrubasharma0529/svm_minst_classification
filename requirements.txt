@@ -1,0 +1,15 @@
+python
+streamlit
+postman
+fastapi
+ngrok
+joblib
+PIL
+numpy
+pandas
+matplot
+sckit-learn
+svm
+pca
+standardscaler
+GridSearchCV

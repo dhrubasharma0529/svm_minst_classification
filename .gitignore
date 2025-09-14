@@ -1,0 +1,5 @@
+.ipynb_checkpoints
+.vscode
+dataset
+digit-recognizer
+loaded_models
